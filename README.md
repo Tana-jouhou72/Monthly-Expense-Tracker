@@ -1,4 +1,4 @@
-# Personal Expense Tracker
+# Personal Expense Tracker (CS50P final project)
 
 A Python-based command-line application to track daily expenses and view monthly statistics.
 
